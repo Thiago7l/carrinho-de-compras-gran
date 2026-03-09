@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lojinha da Gran Faculdade</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="carrinho.css">
+    <style>
+        /* Estilos rápidos para garantir o alinhamento das imagens locais */
+        .img-fluid { max-height: 80px; width: auto; object-fit: contain; }
+        .qtd-valor { padding: 0 10px; font-weight: bold; min-width: 30px; display: inline-block; text-align: center; }
+        .btn-qtd { text-decoration: none; color: #000; font-size: 1.2rem; font-weight: bold; }
+        .btn-qtd:hover { text-decoration: none; color: #e3191e; } /* Vermelho Gran */
+        .cart { background-color: #fff; padding: 4vh 5vh; border-bottom-left-radius: 1rem; border-top-left-radius: 1rem; }
+        .summary { background-color: #f7f7f7; padding: 4vh; border-top-right-radius: 1rem; border-bottom-right-radius: 1rem; }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="card shadow-lg">
+            <div class="row">
+                <div class="col-md-8 cart">
+                    <div class="title mb-4">
+                        <div class="row">
+                            <div class="col">
+                                <h4><b>LOJINHA DA GRANCURSOS</b></h4>
+                            </div>
+                            <div class="col align-self-center text-right text-muted">3 itens</div>
+                        </div>
+                    </div>
+                    
+                    <div class="row border-top border-bottom py-3">
+                        <div class="row main align-items-center w-100">
+                            <div class="col-2">
+                                <img class="img-fluid" src="caneca1.jpg" alt="Caneca Eu Dou Conta">
+                            </div>
+                            <div class="col">
+                                <div class="row text-muted">Art.No: 091091001</div>
+                                <div class="row">Caneca Eu Dou Conta</div>
+                            </div>
+                            <div class="col text-center">
+                                <a href="#" class="btn-qtd menos">-</a>
+                                <span class="border qtd-valor">2</span>
+                                <a href="#" class="btn-qtd mais">+</a>
+                            </div>
+                            <div class="col text-right">
+                                <span class="preco-unitario" data-preco="45.00" style="display:none;"></span>
+                                <span class="total-item">R$ 90,00</span> 
+                                <span class="close ml-2" style="cursor:pointer;">&#10005;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row border-bottom py-3">
+                        <div class="row main align-items-center w-100">
+                            <div class="col-2">
+                                <img class="img-fluid" src="moleskine.jpg" alt="Moleskine">
+                            </div>
+                            <div class="col">
+                                <div class="row text-muted">Art.No: 056289891</div>
+                                <div class="row">Moleskine</div>
+                            </div>
+                            <div class="col text-center">
+                                <a href="#" class="btn-qtd menos">-</a>
+                                <span class="border qtd-valor">1</span>
+                                <a href="#" class="btn-qtd mais">+</a>
+                            </div>
+                            <div class="col text-right">
+                                <span class="preco-unitario" data-preco="39.90" style="display:none;"></span>
+                                <span class="total-item">R$ 39,90</span> 
+                                <span class="close ml-2" style="cursor:pointer;">&#10005;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row border-bottom py-3">
+                        <div class="row main align-items-center w-100">
+                            <div class="col-2">
+                                <img class="img-fluid" src="caneca2.jpg" alt="Caneca Mágica">
+                            </div>
+                            <div class="col">
+                                <div class="row text-muted">Art.No: 091091002</div>
+                                <div class="row">Caneca Mágica</div>
+                            </div>
+                            <div class="col text-center">
+                                <a href="#" class="btn-qtd menos">-</a>
+                                <span class="border qtd-valor">1</span>
+                                <a href="#" class="btn-qtd mais">+</a>
+                            </div>
+                            <div class="col text-right">
+                                <span class="preco-unitario" data-preco="49.90" style="display:none;"></span>
+                                <span class="total-item">R$ 49,90</span> 
+                                <span class="close ml-2" style="cursor:pointer;">&#10005;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="back-to-shop mt-4">
+                        <a href="#" class="text-muted">&leftarrow; VOLTAR</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 summary">
+                    <div><h5><b>RESUMO</b></h5></div>
+                    <hr>
+                    <div class="row py-3">
+                        <div class="col">SUBTOTAL</div>
+                        <div class="col text-right subtotal-geral">R$ 179,80</div>
+                    </div>
+                    <button class="btn btn-dark w-100 mt-2">CONTINUAR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="carrinho.js"></script>
+</body>
+</html>
